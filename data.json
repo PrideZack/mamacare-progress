@@ -1,0 +1,135 @@
+{
+ "generated": "2027-01-02T18:17:53.584Z",
+ "generatedText": "2 Jan 2027, 20:17",
+ "lastChange": "2027-01-02T12:05:32.000Z",
+ "lastChangeText": "2 Jan 2027, 14:05",
+ "pilot": 42.1,
+ "all": 15,
+ "road": [
+  {
+   "t": "Groundwork",
+   "d": "Plans, design, rules and decisions",
+   "p": 32,
+   "s": "In progress",
+   "now": false
+  },
+  {
+   "t": "Building the first version",
+   "d": "The core app, tools and offline guide",
+   "p": 51,
+   "s": "Now",
+   "now": true
+  },
+  {
+   "t": "Health review and approvals",
+   "d": "Clinicians check all content; legal and privacy sign-off",
+   "p": 0,
+   "s": "Next",
+   "now": false
+  },
+  {
+   "t": "Harare pilot",
+   "d": "A small group of mothers tries the app",
+   "p": 0,
+   "s": "Later",
+   "now": false
+  },
+  {
+   "t": "Release in Zimbabwe",
+   "d": "Open to all mothers, then booking and more",
+   "p": 0,
+   "s": "Later",
+   "now": false
+  }
+ ],
+ "features": [
+  {
+   "label": "Sign in with your phone number",
+   "sub": "",
+   "status": "ready"
+  },
+  {
+   "label": "Set up your pregnancy",
+   "sub": "Due date or last period",
+   "status": "ready"
+  },
+  {
+   "label": "Week-by-week guide",
+   "sub": "Works offline",
+   "status": "ready"
+  },
+  {
+   "label": "My clinic",
+   "sub": "Clinic numbers checked by our team, one tap to call",
+   "status": "ready"
+  },
+  {
+   "label": "Health-worker review system",
+   "sub": "How content gets clinically checked",
+   "status": "ready"
+  },
+  {
+   "label": "Weight and blood pressure log",
+   "sub": "",
+   "status": "ready"
+  },
+  {
+   "label": "Kick counter and contraction timer",
+   "sub": "",
+   "status": "ready"
+  },
+  {
+   "label": "Gentle reminders",
+   "sub": "Visits and check-ins, private on your lock screen",
+   "status": "ready"
+  },
+  {
+   "label": "Health records and visit calendar",
+   "sub": "Keep your results and scans safe",
+   "status": "ready"
+  },
+  {
+   "label": "Clinician-approved health content",
+   "sub": "Needed before the pilot",
+   "status": "later"
+  },
+  {
+   "label": "Shona and Ndebele",
+   "sub": "",
+   "status": "later"
+  },
+  {
+   "label": "Partner clinics and health centres",
+   "sub": "",
+   "status": "later"
+  },
+  {
+   "label": "Find a doctor or health centre",
+   "sub": "",
+   "status": "later"
+  },
+  {
+   "label": "Booking appointments",
+   "sub": "After the pilot",
+   "status": "later"
+  }
+ ],
+ "faq": [
+  [
+   "When will MAMA CARE launch?",
+   "There's no public date yet. The next milestone is a small pilot with mothers in Harare. A wider release in Zimbabwe follows once the pilot shows the app is safe and useful."
+  ],
+  [
+   "Why does it take time?",
+   "This is a health app. Every piece of pregnancy advice must be reviewed by qualified clinicians, and mothers' data must be protected to a high standard before anyone uses it."
+  ],
+  [
+   "Will it work without data?",
+   "Yes. The weekly pregnancy guide and the tools save on the phone and send when you're back online."
+  ],
+  [
+   "Which languages?",
+   "English first, with Shona and Ndebele planned before the pilot."
+  ]
+ ]
+}

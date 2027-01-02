@@ -1,0 +1,589 @@
+{
+ "generated": "2027-01-02T18:17:53.584Z",
+ "generatedText": "2 Jan 2027, 20:17",
+ "develop": "f914ec3 Merge PR #32: admin clinic directory screens for directory_admin (Lovable MC-TASK-024, ported by Qoder)",
+ "pilot": 42.1,
+ "all": 15,
+ "phases": [
+  [
+   "Phase 0 — Groundwork",
+   31.6
+  ],
+  [
+   "Phase 1 — MVP (Sprints S0–S9)",
+   50.6
+  ],
+  [
+   "Harare pilot with mothers",
+   0
+  ],
+  [
+   "Phase 2 — Booking and growth",
+   0
+  ],
+  [
+   "Phase 2.5",
+   0
+  ],
+  [
+   "Phase 3 — Marketplace",
+   0
+  ],
+  [
+   "Phase 4",
+   0
+  ],
+  [
+   "Phase 5",
+   0
+  ]
+ ],
+ "areas": [
+  [
+   "Business & partners",
+   20
+  ],
+  [
+   "Software",
+   67.3
+  ],
+  [
+   "Design",
+   80
+  ],
+  [
+   "Decisions",
+   33.3
+  ],
+  [
+   "Clinical & content",
+   0
+  ],
+  [
+   "Legal & compliance",
+   0
+  ]
+ ],
+ "sprints": [
+  [
+   "S0 Set-up",
+   100,
+   [
+    {
+     "s": 1,
+     "t": "Monorepo, pregnancy engine, API and app shells",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Sprint 0 verified on Windows (Qoder)",
+     "n": "done (project folder)"
+    }
+   ]
+  ],
+  [
+   "S1 Sign-in and onboarding",
+   84.6,
+   [
+    {
+     "s": 1,
+     "t": "Architecture pack (PR #1)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Sign-in API, sessions, MFA, audit (PR #2)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Mother onboarding app (PR #3)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Security and contract tests (PR #4)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "v0 design applied to the app (PR #5)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Admin portal shell (PR #6)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Follow-ups (PR #7)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Admin sign-in + two-step verification (PR #10)",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "Language picker (Shona/Ndebele ready)",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "SMS provider contract (D17)",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S2 Offline and content system",
+   80,
+   [
+    {
+     "s": 1,
+     "t": "ADR 0006/0007 and content model (PR #8)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Encrypted offline store (PR #9)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Development builds and device checks (PR #11)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "CMS: collections, review workflow, staff sign-in (MC-TASK-013)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Dating and Home designs",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "Pregnancy-engine test vectors signed by the panel",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S3 Week-by-week content",
+   66.7,
+   [
+    {
+     "s": 1,
+     "t": "Sprint 3 designs (v0 MC-TASK-015)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Content sync API (bundles, deltas) — MC-TASK-017",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Week detail, Mother this week, danger signs, Call my clinic — MC-TASK-018",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "CMS review dashboard — MC-TASK-021",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "First 20 weeks of content approved by the panel",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S4 Tools and notifications",
+   80,
+   [
+    {
+     "s": 1,
+     "t": "Reminders (local notifications, ADR 0009)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Weight, blood pressure, kick counter, contractions — MC-TASK-026",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "Push set-up (FCM/APNs)",
+     "n": "Phase 2 per ADR 0009 (after D4)"
+    }
+   ]
+  ],
+  [
+   "S5 Health records and calendar",
+   80,
+   [
+    {
+     "s": 1,
+     "t": "Records + encrypted attachments API (MC-TASK-032)",
+     "n": "merged"
+    },
+    {
+     "s": 1,
+     "t": "Health record, add record, calendar, reminders screens",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "Storage encryption keys (D4)",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S6 Directory of doctors and centres",
+   14.3,
+   [
+    {
+     "s": 1,
+     "t": "Verified clinic contacts, My clinic (MC-TASK-023)",
+     "n": "merged"
+    },
+    {
+     "s": 0,
+     "t": "Directory API (PostGIS), onboarding + verification",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Find a doctor, profile, centre map",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Provider/centre portal + verification queue",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S7 Community",
+   0,
+   [
+    {
+     "s": 0,
+     "t": "Community API + auto-flagging",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Feed, groups, composer",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Moderation queue + moderators",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S8 Library, loss flow, data rights",
+   0,
+   [
+    {
+     "s": 0,
+     "t": "Learn library and search",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Full loss flow, data export/delete, app lock",
+     "n": "Basic loss suppression already built in Sprint 1"
+    },
+    {
+     "s": 0,
+     "t": "Shona translations loaded",
+     "n": "not started"
+    }
+   ]
+  ],
+  [
+   "S9 Hardening and launch prep",
+   0,
+   [
+    {
+     "s": 0,
+     "t": "Performance, accessibility, low-end phones",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "External penetration test",
+     "n": "not started"
+    },
+    {
+     "s": 0,
+     "t": "Store listings and privacy labels",
+     "n": "not started"
+    }
+   ]
+  ]
+ ],
+ "p0": [
+  {
+   "s": 1,
+   "t": "Development plan and tools list",
+   "n": "done (project folder)"
+  },
+  {
+   "s": 1,
+   "t": "Team AEGIS set-up (rules, roles, workflow)",
+   "n": "done (project folder)"
+  },
+  {
+   "s": 1,
+   "t": "GitHub repository and CI",
+   "n": "merged"
+  },
+  {
+   "s": 1,
+   "t": "Architecture decisions ADR 0001–0005",
+   "n": "merged"
+  },
+  {
+   "s": 1,
+   "t": "Design system v1 (v0)",
+   "n": "merged"
+  },
+  {
+   "s": 0,
+   "t": "Decisions D1–D12 recorded",
+   "n": "0 of 12 decided"
+  },
+  {
+   "s": 1,
+   "t": "Decisions D13 onwards recorded",
+   "n": "20 of 20 decided"
+  },
+  {
+   "s": 0,
+   "t": "Clinical advisory panel engaged",
+   "n": "No panel yet"
+  },
+  {
+   "s": 0,
+   "t": "User research interviews",
+   "n": "not started"
+  },
+  {
+   "s": 0,
+   "t": "Brand: logo, app icon, store graphics",
+   "n": "not started"
+  },
+  {
+   "s": 0,
+   "t": "Legal opinion and POTRAZ licence",
+   "n": "not started"
+  },
+  {
+   "s": 0,
+   "t": "Privacy impact assessment",
+   "n": "not started"
+  },
+  {
+   "s": 0,
+   "t": "Real terms of use, privacy notice and consent texts",
+   "n": "App uses placeholders"
+  },
+  {
+   "s": 0,
+   "t": "Company registration, Paynow and store accounts (D12)",
+   "n": "not started"
+  },
+  {
+   "s": 0,
+   "t": "Partners signed: 40 providers, 30 health centres",
+   "n": "not started"
+  }
+ ],
+ "prs": [
+  {
+   "n": 33,
+   "title": "MC-TASK-035: language support — picker, account sync, Shona/Ndebele-ready text (contract 0.7.0)",
+   "branch": "feature/claude/mc-task-035",
+   "base": "develop",
+   "sha": "92963b9",
+   "ci": "green",
+   "updated": "2 Jan 2027, 17:17",
+   "draft": false
+  }
+ ],
+ "merged": [
+  {
+   "n": 32,
+   "title": "feat(admin): clinic directory screens for directory_admin [MC-TASK-024]",
+   "at": "2 Jan"
+  },
+  {
+   "n": 27,
+   "title": "MC-TASK-031: reminders on the phone — visits, something new, quiet hours (ADR 0009)",
+   "at": "2 Jan"
+  },
+  {
+   "n": 29,
+   "title": "MC-TASK-033: phone screens — My health record, Add record, Record details, Visits and reminders",
+   "at": "2 Jan"
+  },
+  {
+   "n": 31,
+   "title": "MC-TASK-034 (main): progress site uses ~90% fewer GitHub Actions minutes",
+   "at": "2 Jan"
+  },
+  {
+   "n": 30,
+   "title": "MC-TASK-034: developer view back on the progress site (#dev, D35) + ~90% fewer Actions minutes",
+   "at": "31 Dec"
+  },
+  {
+   "n": 21,
+   "title": "MC-TASK-025: Qoder PR #20 notes — district filter, faster return from offline; D32",
+   "at": "31 Dec"
+  },
+  {
+   "n": 28,
+   "title": "MC-TASK-032: health records API — encrypted, virus-scanned files (ADR 0010, contract 0.6.0)",
+   "at": "31 Dec"
+  },
+  {
+   "n": 23,
+   "title": "MC-TASK-026: pregnancy tools — weight, blood pressure, kick counter, contraction timer (contract 0.5.0)",
+   "at": "30 Dec"
+  },
+  {
+   "n": 22,
+   "title": "ADR 0009 notifications + ADR 0010 health-record files (proposed) [MC-TASK-027/028]",
+   "at": "29 Dec"
+  },
+  {
+   "n": 26,
+   "title": "MC-TASK-030 (main): progress-site workflow for hourly + after-CI updates",
+   "at": "29 Dec"
+  }
+ ],
+ "runs": [
+  {
+   "name": "Progress site",
+   "sha": "f914ec3",
+   "result": "success",
+   "at": "2 Jan 2027, 14:05"
+  },
+  {
+   "name": "Progress site",
+   "sha": "b3d4721",
+   "result": "cancelled",
+   "at": "2 Jan 2027, 14:04"
+  },
+  {
+   "name": "Progress site",
+   "sha": "eae76d1",
+   "result": "success",
+   "at": "31 Dec 2026, 08:14"
+  },
+  {
+   "name": "Progress site",
+   "sha": "71150c4",
+   "result": "success",
+   "at": "31 Dec 2026, 08:04"
+  },
+  {
+   "name": "Progress site",
+   "sha": "aad7971",
+   "result": "success",
+   "at": "31 Dec 2026, 08:04"
+  },
+  {
+   "name": "Progress site",
+   "sha": "2b0fd71",
+   "result": "cancelled",
+   "at": "30 Dec 2026, 22:46"
+  }
+ ],
+ "undecided": [
+  "D1 Product name & trademark",
+  "D2 Mobile framework",
+  "D3 Backend shape",
+  "D4 Hosting & data residency",
+  "D5 Launch languages",
+  "D6 Launch cities",
+  "D7 Free vs paid boundaries",
+  "D8 Delivery ownership",
+  "D9 Virtual consultations",
+  "D10 Mother–doctor chat",
+  "D11 Advisory panel members",
+  "D12 Company, accounts & funding"
+ ],
+ "waiting": [
+  [
+   "Director",
+   "merge PR #27 (reminders) and PR #29 (record screens) — both touch loss handling (D32 exception); merge PR #32 (admin clinic directory, adds a staff role)"
+  ],
+  [
+   "Director",
+   "D4 hosting and data residency (blocks production file storage and KMS)."
+  ],
+  [
+   "Director",
+   "check GitHub Actions minutes (all runs were queued on 30 Dec); PRs #30/#31 cut the progress site's use by ~90%."
+  ],
+  [
+   "Clinical panel",
+   "not yet engaged. Needed for content, engine test vectors and the UI wording sheet (UI-WORDING-REVIEW-001 sections A–E)."
+  ],
+  [
+   "Director",
+   "pilot clinic list; emergency number (ADR 0008 option D)."
+  ],
+  [
+   "Anyone with an Android phone",
+   "TalkBack check (TALKBACK-CHECK-001)."
+  ],
+  [
+   "Legal",
+   "POTRAZ licence, privacy impact assessment."
+  ]
+ ],
+ "team": [
+  [
+   "Claude",
+   "Chief architect / lead engineer",
+   "Merged PRs #21, #28; verified Qoder's PR #32 (PASS WITH NOTES); developer view back on the site"
+  ],
+  [
+   "Qoder",
+   "Integration and QA",
+   "Round 4 done (PR #21, #29 PASS WITH NOTES); ported MC-TASK-024 as PR #32"
+  ],
+  [
+   "v0",
+   "UI/UX architect",
+   "MC-TASK-029 delivered (tool and record screen specs)"
+  ],
+  [
+   "Lovable",
+   "Admin portal features",
+   "MC-TASK-024 delivered (out of credits; work on GitHub)"
+  ],
+  [
+   "Director",
+   "Final authority",
+   "PRs #27, #29, #32; D4; clinical panel"
+  ]
+ ]
+}

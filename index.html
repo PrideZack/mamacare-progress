@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAMA CARE progress</title>
+<meta name="description" content="How close the MAMA CARE pregnancy and baby-care app for Zimbabwe is to its first pilot and release. Updated automatically.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1016);--ink:light-dark(#2a1520,#f6e9ef);--soft:light-dark(#6b5560,#c9b3bd);--berry:light-dark(#9b2c5a,#e27aa6);--peach:light-dark(#ffe6da,#3a1f2b);--teal:light-dark(#0f7b74,#5fd1c7);--line:light-dark(#f0dbe3,#3d2632);--on:light-dark(#fff,#1a1016)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.08;margin:0 0 .4em}h2{font-size:clamp(24px,3.4vw,32px)}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:44px 0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--berry);color:var(--on);padding:44px 0 52px}
+.brand{font-weight:700;letter-spacing:.02em;font-size:18px;opacity:.9;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.live{font-size:13px;font-weight:600;border:1px solid currentColor;border-radius:20px;padding:1px 10px 1px 8px;display:inline-flex;gap:6px;align-items:center}
+.live i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero h1{font-size:clamp(32px,5vw,50px);max-width:16em;margin:14px 0 18px}
+.hero p{max-width:38em;font-size:17px;margin:0 0 28px;opacity:.92}
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media(max-width:700px){.big{grid-template-columns:minmax(0,1fr)}}
+.meter b{font-size:clamp(44px,7vw,68px);line-height:1;display:block}
+.meter span{display:block;margin:4px 0 12px}
+.track{height:16px;border-radius:9px;background:rgba(127,127,127,.35);overflow:hidden}
+.fill{height:100%;background:var(--on);border-radius:9px;width:0;transition:width 1.2s ease}
+.upd{font-size:13px;opacity:.85;margin-top:22px}
+
+.road{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+@media(max-width:760px){.road{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--peach);border-radius:14px;padding:16px}
+.step.now{outline:3px solid var(--berry)}
+.step h3{margin:0 0 6px;font-size:17px;line-height:1.25}
+.step p{margin:0 0 10px;color:var(--soft);font-size:14px}
+.tag{font-size:13px;font-weight:600;color:var(--berry)}
+.mini{height:8px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:8px}
+.mini i{display:block;height:100%;background:var(--berry)}
+
+.feat{background:var(--peach)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+.col{background:var(--bg);border-radius:16px;padding:20px}
+.col h3{margin:0 0 12px;font-size:19px;display:flex;gap:10px;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.col ul{margin:0;padding:0;list-style:none}
+.col li{padding:9px 0;border-top:1px solid var(--line)}
+.col li small{display:block;color:var(--soft);font-size:13px}
+
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+.faq h3{margin:0 0 6px;font-size:18px;color:var(--berry)}
+.faq p{margin:0;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:13px;color:var(--soft)}
+#err{display:none;background:var(--peach);padding:10px 20px;font-size:14px}
+</style>
+</head>
+<body>
+<div id="err">Couldn't load the latest figures. Showing what we had; we'll keep trying.</div>
+<main id="pub">
+<header class="hero">
+ <div class="w">
+  <div class="brand">MAMA CARE <span class="live" title="This page updates itself"><i></i>Live</span></div>
+  <h1 id="headline">How close MAMA CARE is to launch</h1>
+  <p>MAMA CARE is a pregnancy, maternal-health and baby-care app for Zimbabwe. This page updates itself as work is finished, so you can see how far we've come and what still needs to happen before mothers can use it.</p>
+  <div class="big">
+   <div class="meter"><b id="pilotN">–</b><span>ready for the Harare pilot</span><div class="track"><div class="fill" id="pilotBar"></div></div></div>
+   <div class="meter"><b id="allN">–</b><span>of the full long-term plan</span><div class="track"><div class="fill" id="allBar"></div></div></div>
+  </div>
+  <div class="upd" id="upd">Loading the latest figures…</div>
+ </div>
+</header>
+
+<section>
+ <div class="w">
+  <h2>The road to release</h2>
+  <p style="color:var(--soft);max-width:40em;margin:0">We're building and testing the first version now. Real mothers only use the app once its health content has been checked by clinicians and the legal approvals are in place.</p>
+  <div class="road" id="road"></div>
+ </div>
+</section>
+
+<section class="feat">
+ <div class="w">
+  <h2>What's in the app</h2>
+  <div class="cols" id="cols"></div>
+ </div>
+</section>
+
+<section>
+ <div class="w faq" id="faq"></div>
+</section>
+<footer><div class="w">Figures are worked out automatically from the MAMA CARE project plan and our code repository. They show work completed, not a promised date. · <a href="#dev">Developer view</a></div></footer>
+</main>
+
+<style>
+#devv{display:none;padding:28px 0 50px}
+body.dev #pub{display:none}body.dev #devv{display:block}
+.dtop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.dtop a{color:var(--berry);font-weight:600}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 8px}
+.kp div{background:var(--peach);border-radius:12px;padding:12px 14px}
+.kp b{display:block;font-size:26px;line-height:1.1;color:var(--berry)}
+.kp span{font-size:13px;color:var(--soft)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media(max-width:800px){.g2{grid-template-columns:minmax(0,1fr)}}
+#devv h2{font-size:24px;margin-top:30px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+.row .mini{margin:0}.row em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.it{display:flex;gap:10px;padding:5px 0 5px 4px;font-size:14px}
+.it .s{flex:none;width:1.4em;text-align:center;font-weight:700}
+.done .s{color:var(--teal)}.part .s{color:var(--berry)}.todo .s{color:var(--soft)}
+.it small{color:var(--soft);margin-inline-start:auto;text-align:end}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600}
+.pill{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:600;background:var(--peach);color:var(--berry)}
+.wl{list-style:none;padding:0;margin:0}.wl li{padding:6px 0;border-bottom:1px solid var(--line)}.wl b{color:var(--berry)}
+.scroll{overflow-x:auto}
+</style>
+<section id="devv" aria-label="Developer view">
+ <div class="w">
+  <div class="dtop"><h1 style="font-size:clamp(28px,4vw,40px);margin:0">Developer view</h1><a href="#">← Public view</a></div>
+  <div style="color:var(--soft);font-size:14px" id="dmeta">Loading…</div>
+  <div class="kp" id="kp"></div>
+  <h2>Open pull requests</h2>
+  <div class="scroll"><table><thead><tr><th>PR</th><th>What</th><th>Branch → base</th><th>CI</th><th>Last activity</th></tr></thead><tbody id="prs"></tbody></table></div>
+  <div class="g2">
+   <div><h2>By phase</h2><div id="phases"></div></div>
+   <div><h2>By area</h2><div id="areas"></div></div>
+  </div>
+  <h2>Phase 1 sprints <small style="font-size:14px;color:var(--soft);font-weight:400">tap a sprint for its items</small></h2>
+  <div id="sprints"></div>
+  <h2>Phase 0 groundwork</h2>
+  <div id="p0"></div>
+  <div class="g2">
+   <div><h2>Waiting on people</h2><ul class="wl" id="wait"></ul></div>
+   <div><h2>Decisions without an answer</h2><ul class="wl" id="undec"></ul></div>
+  </div>
+  <h2>Who is doing what</h2>
+  <div class="scroll"><table><thead><tr><th>Who</th><th>Role</th><th>Now</th></tr></thead><tbody id="team"></tbody></table></div>
+  <div class="g2">
+   <div><h2>Recently merged</h2><table><tbody id="merged"></tbody></table></div>
+   <div><h2>Latest runs on develop</h2><table><tbody id="runs"></tbody></table></div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);if(m<2)return'just now';if(m<60)return m+' minutes ago';const h=Math.round(m/60);if(h<48)return h+' hour'+(h>1?'s':'')+' ago';return Math.round(h/24)+' days ago'};
+const COLS=[['ready','Ready','var(--teal)'],['building','Being built','var(--berry)'],['later','Still to come','var(--soft)']];
+let last=null;
+function headline(p){if(p<10)return'Just getting started on MAMA CARE';if(p<25)return'About a quarter of the way to our first test with mothers in Harare';if(p<40)return'About a third of the way to our first test with mothers in Harare';if(p<60)return'About halfway to our first test with mothers in Harare';if(p<90)return'Most of the way to our first test with mothers in Harare';if(p<100)return'Almost ready for our first test with mothers in Harare';return'Ready for our first test with mothers in Harare'}
+function render(d){
+ last=d;
+ $('headline').textContent=headline(d.pilot);
+ const show=(n,b,v)=>{$(n).textContent=Math.round(v)+'%';requestAnimationFrame(()=>$(b).style.width=v+'%')};
+ show('pilotN','pilotBar',d.pilot);show('allN','allBar',d.all);
+ tick();
+ $('road').innerHTML=d.road.map(r=>`<div class="step${r.now?' now':''}"><span class="tag">${esc(r.s)}</span><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p><div class="mini" role="img" aria-label="${Number(r.p)}% done"><i style="width:${Number(r.p)}%"></i></div></div>`).join('');
+ $('cols').innerHTML=COLS.map(([k,h,c])=>{const it=d.features.filter(f=>f.status===k);return`<div class="col"><h3><span class="dot" style="background:${c}"></span>${h}</h3><ul>${it.length?it.map(f=>`<li>${esc(f.label)}${f.sub?`<small>${esc(f.sub)}</small>`:''}</li>`).join(''):'<li><small>Nothing here yet</small></li>'}</ul></div>`}).join('');
+ $('faq').innerHTML=d.faq.map(([q,a])=>`<div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join('');
+}
+function tick(){if(!last)return;$('upd').textContent=`Checked ${ago(last.generated)} · last change to the app ${last.lastChange?ago(last.lastChange):'–'}`}
+async function load(){
+ try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;render(await r.json());$('err').style.display='none'}
+ catch{$('err').style.display='block'}
+}
+// ---------- Developer view (#dev; D35) ----------
+const sym={1:'✔',0.5:'◐',0:'·'},cls={1:'done',0.5:'part',0:'todo'};
+const bar=(n,p)=>`<div class="row"><span>${esc(n)}</span><div class="mini" role="img" aria-label="${Number(p)}%"><i style="width:${Number(p)}%"></i></div><em>${Number(p)}%</em></div>`;
+const item=i=>`<div class="it ${cls[i.s]}"><span class="s" aria-label="${cls[i.s]}">${sym[i.s]}</span><span>${esc(i.t)}</span>${i.n?`<small>${esc(i.n)}</small>`:''}</div>`;
+const ci=c=>c.startsWith('green')?'🟢 green':c==='running'?'⏳ running':c.startsWith('failed')?'🔴 '+esc(c):esc(c);
+let devLoaded=0;
+async function loadDev(){
+ try{const r=await fetch('dev.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();devLoaded=Date.now();
+  $('dmeta').textContent=`Updated ${d.generatedText} (CAT) · develop ${String(d.develop).split(' ')[0]}`;
+  $('kp').innerHTML=[[d.pilot+'%','to the Harare pilot'],[d.all+'%','whole app'],[String(d.prs.length),'open pull requests'],[String(d.undecided.length),'decisions without an answer']].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  $('prs').innerHTML=d.prs.length?d.prs.map(p=>`<tr><td>#${Number(p.n)}${p.draft?' (draft)':''}</td><td>${esc(p.title)}</td><td><code>${esc(p.branch)}</code> → <code>${esc(p.base)}</code></td><td><span class="pill">${ci(p.ci)}</span></td><td>${esc(p.updated)}</td></tr>`).join(''):'<tr><td colspan="5">None open.</td></tr>';
+  $('phases').innerHTML=d.phases.map(([n,p])=>bar(n,p)).join('');
+  $('areas').innerHTML=d.areas.map(([n,p])=>bar(n,p)).join('');
+  $('sprints').innerHTML=d.sprints.map(([n,p,its])=>`<details${p>0&&p<100?' open':''}><summary>${bar(n,p)}</summary>${its.length?its.map(item).join(''):'<div class="it todo"><span class="s">·</span><span>Not planned in detail yet</span></div>'}</details>`).join('');
+  $('p0').innerHTML=d.p0.map(item).join('');
+  $('wait').innerHTML=d.waiting.map(([w,t])=>`<li><b>${esc(w)}:</b> ${esc(t)}</li>`).join('');
+  $('undec').innerHTML=d.undecided.length?d.undecided.map(x=>`<li>${esc(x)}</li>`).join(''):'<li>None.</li>';
+  $('team').innerHTML=d.team.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+  $('merged').innerHTML=d.merged.map(m=>`<tr><td>#${Number(m.n)}</td><td>${esc(m.title)}</td><td style="color:var(--soft)">${esc(m.at)}</td></tr>`).join('');
+  $('runs').innerHTML=d.runs.map(x=>`<tr><td>${esc(x.name)}</td><td><code>${esc(x.sha)}</code></td><td>${esc(x.result)}</td><td style="color:var(--soft)">${esc(x.at)}</td></tr>`).join('');
+ }catch{$('dmeta').textContent="Couldn't load the developer figures. We'll keep trying."}
+}
+const route=()=>{const dev=location.hash==='#dev';document.body.classList.toggle('dev',dev);if(dev&&Date.now()-devLoaded>60000)loadDev();scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+setInterval(()=>{if(location.hash==='#dev')loadDev()},120000);
+load();setInterval(load,120000);setInterval(tick,30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}
+</script>
+</body>
+</html>
